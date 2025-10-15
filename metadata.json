@@ -1,0 +1,5 @@
+{
+  "name": "Samsul Imóveis - Decorador Virtual",
+  "description": "Uma aplicação para gerar móveis e decorar cômodos de imóveis utilizando IA. Faça o upload de uma foto do ambiente, escolha o tipo de cômodo e o estilo de decoração para visualizar uma nova proposta de design.",
+  "requestFramePermissions": []
+}
